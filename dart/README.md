@@ -23,7 +23,7 @@ dependencies:
     git:
       url: https://github.com/javicebri/Nabia.git
       path: dart
-      ref: v0.4.0 # the release to use
+      ref: v0.5.0 # the release to use
 ```
 
 ## Quick start

@@ -9,6 +9,8 @@ they are always listed under **Changed** or **Removed**.
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-11-29
+
 ### Added
 
 - Daily variables `relative_humidity_max` and `relative_humidity_min`

@@ -28,9 +28,9 @@ Install a tagged version from Git, so each project controls when it
 upgrades:
 
 ```bash
-pip install "nabia[pandas] @ git+https://github.com/javicebri/Nabia@v0.4.0"
+pip install "nabia[pandas] @ git+https://github.com/javicebri/Nabia@v0.5.0"
 # or, with uv
-uv add git+https://github.com/javicebri/Nabia --tag v0.4.0 --extra pandas
+uv add git+https://github.com/javicebri/Nabia --tag v0.5.0 --extra pandas
 ```
 
 The `pandas` extra is optional and only needed for `to_dataframe()`.
@@ -48,7 +48,7 @@ dependencies:
     git:
       url: https://github.com/javicebri/Nabia.git
       path: dart
-      ref: v0.4.0
+      ref: v0.5.0
 ```
 
 ## Quick start
