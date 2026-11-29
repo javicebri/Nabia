@@ -371,6 +371,8 @@
         "air_temperature_min",
         "relative_humidity",
         "relative_humidity_mean",
+        "relative_humidity_max",
+        "relative_humidity_min",
         "dew_point",
         "vapour_pressure_deficit",
         "precipitation",

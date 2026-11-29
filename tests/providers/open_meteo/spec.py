@@ -40,7 +40,12 @@ FIXTURES = Path(__file__).parent / "fixtures"
 #: when a gap is closed upstream, so this list never goes stale.
 KNOWN_SPEC_GAPS: Snapshot = {
     "forecast": {
-        "daily": ["relative_humidity_2m_mean", "temperature_2m_mean"],
+        "daily": [
+            "relative_humidity_2m_max",
+            "relative_humidity_2m_mean",
+            "relative_humidity_2m_min",
+            "temperature_2m_mean",
+        ],
     },
 }
 

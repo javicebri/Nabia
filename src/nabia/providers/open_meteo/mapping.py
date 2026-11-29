@@ -16,7 +16,7 @@ from types import MappingProxyType
 from nabia.catalog import NativeVariable, Unit, Variable, VariableTable
 from nabia.core.models import SourceKind
 
-VERIFIED_ON = date(2026, 11, 7)
+VERIFIED_ON = date(2026, 11, 29)
 
 #: Credit line required by the CC BY 4.0 data licence.
 ATTRIBUTION = (
@@ -149,6 +149,12 @@ _DAILY = {
     ),
     Variable.RELATIVE_HUMIDITY_MEAN: NativeVariable(
         name="relative_humidity_2m_mean", unit=Unit.PERCENT
+    ),
+    Variable.RELATIVE_HUMIDITY_MAX: NativeVariable(
+        name="relative_humidity_2m_max", unit=Unit.PERCENT
+    ),
+    Variable.RELATIVE_HUMIDITY_MIN: NativeVariable(
+        name="relative_humidity_2m_min", unit=Unit.PERCENT
     ),
     Variable.PRECIPITATION: NativeVariable(
         name="precipitation_sum", unit=Unit.MILLIMETRE

@@ -11,6 +11,8 @@
   "temperature_2m_max": "°C",
   "temperature_2m_min": "°C",
   "relative_humidity_2m_mean": "%",
+  "relative_humidity_2m_max": "%",
+  "relative_humidity_2m_min": "%",
   "precipitation_sum": "mm",
   "rain_sum": "mm",
   "wind_speed_10m_max": "m/s",
@@ -40,6 +42,14 @@
   "relative_humidity_2m_mean": [
    83,
    83
+  ],
+  "relative_humidity_2m_max": [
+   94,
+   95
+  ],
+  "relative_humidity_2m_min": [
+   57,
+   60
   ],
   "precipitation_sum": [
    10.1,

@@ -57,6 +57,8 @@ class Variable(StrEnum):
     AIR_TEMPERATURE_MIN = "air_temperature_min"
     RELATIVE_HUMIDITY = "relative_humidity"
     RELATIVE_HUMIDITY_MEAN = "relative_humidity_mean"
+    RELATIVE_HUMIDITY_MAX = "relative_humidity_max"
+    RELATIVE_HUMIDITY_MIN = "relative_humidity_min"
     DEW_POINT = "dew_point"
     VAPOUR_PRESSURE_DEFICIT = "vapour_pressure_deficit"
     PRECIPITATION = "precipitation"
@@ -147,6 +149,18 @@ VARIABLES: MappingProxyType[Variable, VariableSpec] = MappingProxyType(
             Aggregation.MEAN,
             _D,
             "Mean relative humidity at 2 m over the interval.",
+        ),
+        Variable.RELATIVE_HUMIDITY_MAX: _spec(
+            Unit.PERCENT,
+            Aggregation.MAXIMUM,
+            _D,
+            "Maximum relative humidity at 2 m over the interval.",
+        ),
+        Variable.RELATIVE_HUMIDITY_MIN: _spec(
+            Unit.PERCENT,
+            Aggregation.MINIMUM,
+            _D,
+            "Minimum relative humidity at 2 m over the interval.",
         ),
         Variable.DEW_POINT: _spec(
             Unit.CELSIUS,

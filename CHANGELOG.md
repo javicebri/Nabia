@@ -9,6 +9,14 @@ they are always listed under **Changed** or **Removed**.
 
 ## [Unreleased]
 
+### Added
+
+- Daily variables `relative_humidity_max` and `relative_humidity_min`
+  (Open-Meteo forecast and archive, `relative_humidity_2m_max` and
+  `_min`), next to `relative_humidity_mean`. The forecast's published
+  specification does not list them yet (`KNOWN_SPEC_GAPS`); the live
+  API serves them. Open-Meteo tables verified on 2026-11-29.
+
 ## [0.4.0] - 2026-11-07
 
 ### Added

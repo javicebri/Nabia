@@ -6,7 +6,7 @@
     "archive_url": "https://archive-api.open-meteo.com/v1/archive"
   },
   "constants": {
-    "verified_on": "2026-11-07",
+    "verified_on": "2026-11-29",
     "attribution": "Weather data by Open-Meteo.com (https://open-meteo.com/), CC BY 4.0",
     "default_model": "best_match",
     "archive_sources": {
@@ -27,7 +27,7 @@
   "datasets": {
     "forecast": {
       "reference_url": "https://open-meteo.com/en/docs",
-      "verified_on": "2026-11-07",
+      "verified_on": "2026-11-29",
       "hourly": {
         "air_temperature": {
           "name": "temperature_2m",
@@ -136,6 +136,16 @@
           "unit": "percent",
           "notes": ""
         },
+        "relative_humidity_max": {
+          "name": "relative_humidity_2m_max",
+          "unit": "percent",
+          "notes": ""
+        },
+        "relative_humidity_min": {
+          "name": "relative_humidity_2m_min",
+          "unit": "percent",
+          "notes": ""
+        },
         "precipitation": {
           "name": "precipitation_sum",
           "unit": "millimetre",
@@ -185,7 +195,7 @@
     },
     "archive": {
       "reference_url": "https://open-meteo.com/en/docs/historical-weather-api",
-      "verified_on": "2026-11-07",
+      "verified_on": "2026-11-29",
       "hourly": {
         "air_temperature": {
           "name": "temperature_2m",
@@ -286,6 +296,16 @@
         },
         "relative_humidity_mean": {
           "name": "relative_humidity_2m_mean",
+          "unit": "percent",
+          "notes": ""
+        },
+        "relative_humidity_max": {
+          "name": "relative_humidity_2m_max",
+          "unit": "percent",
+          "notes": ""
+        },
+        "relative_humidity_min": {
+          "name": "relative_humidity_2m_min",
           "unit": "percent",
           "notes": ""
         },

@@ -36,6 +36,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -65,6 +67,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,
@@ -916,6 +926,8 @@
           "air_temperature_max",
           "air_temperature_min",
           "relative_humidity_mean",
+          "relative_humidity_max",
+          "relative_humidity_min",
           "precipitation",
           "rain",
           "wind_speed_max",
@@ -944,6 +956,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -974,6 +988,14 @@
             "relative_humidity_2m_mean": [
               66,
               77
+            ],
+            "relative_humidity_2m_max": [
+              84,
+              85
+            ],
+            "relative_humidity_2m_min": [
+              48,
+              63
             ],
             "precipitation_sum": [
               0.4,
@@ -1025,7 +1047,7 @@
           "precipitation_unit": "mm",
           "forecast_days": "7",
           "past_days": "0",
-          "daily": "temperature_2m_mean,temperature_2m_max,temperature_2m_min,relative_humidity_2m_mean,precipitation_sum,rain_sum,wind_speed_10m_max,wind_gusts_10m_max,wind_direction_10m_dominant,shortwave_radiation_sum,sunshine_duration,et0_fao_evapotranspiration,precipitation_probability_max",
+          "daily": "temperature_2m_mean,temperature_2m_max,temperature_2m_min,relative_humidity_2m_mean,relative_humidity_2m_max,relative_humidity_2m_min,precipitation_sum,rain_sum,wind_speed_10m_max,wind_gusts_10m_max,wind_direction_10m_dominant,shortwave_radiation_sum,sunshine_duration,et0_fao_evapotranspiration,precipitation_probability_max",
           "timeformat": "iso8601"
         }
       },
@@ -1059,6 +1081,14 @@
             "relative_humidity_mean": [
               66.0,
               77.0
+            ],
+            "relative_humidity_max": [
+              84.0,
+              85.0
+            ],
+            "relative_humidity_min": [
+              48.0,
+              63.0
             ],
             "precipitation": [
               0.4,
@@ -1102,6 +1132,8 @@
             "air_temperature_max": "°C",
             "air_temperature_min": "°C",
             "relative_humidity_mean": "%",
+            "relative_humidity_max": "%",
+            "relative_humidity_min": "%",
             "precipitation": "mm",
             "rain": "mm",
             "wind_speed_max": "m/s",
@@ -1465,6 +1497,8 @@
           "air_temperature_max",
           "air_temperature_min",
           "relative_humidity_mean",
+          "relative_humidity_max",
+          "relative_humidity_min",
           "precipitation",
           "rain",
           "wind_speed_max",
@@ -1495,6 +1529,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -1524,6 +1560,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,
@@ -1571,7 +1615,7 @@
           "precipitation_unit": "mm",
           "start_date": "2024-03-31",
           "end_date": "2024-03-31",
-          "daily": "temperature_2m_mean,temperature_2m_max,temperature_2m_min,relative_humidity_2m_mean,precipitation_sum,rain_sum,wind_speed_10m_max,wind_gusts_10m_max,wind_direction_10m_dominant,shortwave_radiation_sum,sunshine_duration,et0_fao_evapotranspiration",
+          "daily": "temperature_2m_mean,temperature_2m_max,temperature_2m_min,relative_humidity_2m_mean,relative_humidity_2m_max,relative_humidity_2m_min,precipitation_sum,rain_sum,wind_speed_10m_max,wind_gusts_10m_max,wind_direction_10m_dominant,shortwave_radiation_sum,sunshine_duration,et0_fao_evapotranspiration",
           "timeformat": "iso8601"
         }
       },
@@ -1605,6 +1649,14 @@
             "relative_humidity_mean": [
               83.0,
               83.0
+            ],
+            "relative_humidity_max": [
+              94.0,
+              95.0
+            ],
+            "relative_humidity_min": [
+              57.0,
+              60.0
             ],
             "precipitation": [
               10.1,
@@ -1644,6 +1696,8 @@
             "air_temperature_max": "°C",
             "air_temperature_min": "°C",
             "relative_humidity_mean": "%",
+            "relative_humidity_max": "%",
+            "relative_humidity_min": "%",
             "precipitation": "mm",
             "rain": "mm",
             "wind_speed_max": "m/s",
@@ -1695,6 +1749,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -1724,6 +1780,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,
@@ -1839,6 +1903,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -1868,6 +1934,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,
@@ -1984,6 +2058,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -2013,6 +2089,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               null,
@@ -2542,6 +2626,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -2571,6 +2657,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,
@@ -2688,6 +2782,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -2717,6 +2813,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,
@@ -2834,6 +2938,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -2863,6 +2969,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,
@@ -3799,6 +3913,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -3828,6 +3944,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,
@@ -3917,6 +4041,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -4221,6 +4347,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -4250,6 +4378,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               1.0
@@ -4339,6 +4475,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -4368,6 +4506,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               null,
@@ -4713,6 +4859,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -4742,6 +4890,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               true,
@@ -4830,6 +4986,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -4859,6 +5017,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               "1.5",
@@ -4947,6 +5113,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -4976,6 +5144,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": 10.1,
             "rain_sum": [
@@ -5061,6 +5237,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -5090,6 +5268,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,
@@ -5686,6 +5872,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -5715,6 +5903,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,
@@ -5803,6 +5999,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -5832,6 +6030,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,
@@ -5920,6 +6126,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -5949,6 +6157,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,
@@ -6036,6 +6252,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -6065,6 +6283,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,
@@ -6153,6 +6379,8 @@
             "temperature_2m_max": "°C",
             "temperature_2m_min": "°C",
             "relative_humidity_2m_mean": "%",
+            "relative_humidity_2m_max": "%",
+            "relative_humidity_2m_min": "%",
             "precipitation_sum": "mm",
             "rain_sum": "mm",
             "wind_speed_10m_max": "m/s",
@@ -6182,6 +6410,14 @@
             "relative_humidity_2m_mean": [
               83,
               83
+            ],
+            "relative_humidity_2m_max": [
+              94,
+              95
+            ],
+            "relative_humidity_2m_min": [
+              57,
+              60
             ],
             "precipitation_sum": [
               10.1,

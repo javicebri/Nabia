@@ -15,8 +15,9 @@ Published specification: one OpenAPI file per API in
 (`forecast.yml`, `historical-weather.yml`), watched by
 `tests/providers/open_meteo/spec.py`. It lags the live API: the daily
 forecast variables `temperature_2m_mean` and
-`relative_humidity_2m_mean` work but are undocumented there
-(`KNOWN_SPEC_GAPS`, checked 2026-11-07).
+`relative_humidity_2m_mean`, `_max` and `_min` work but are
+undocumented there (`KNOWN_SPEC_GAPS`, checked 2026-11-29; the
+archive documents the three humidities).
 
 ## Terms of use
 

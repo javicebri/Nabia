@@ -210,6 +210,24 @@ enum Variable {
     'Mean relative humidity at 2 m over the interval.',
   ),
 
+  /// Maximum relative humidity at 2 m over the interval.
+  relativeHumidityMax(
+    'relative_humidity_max',
+    Unit.percent,
+    Aggregation.maximum,
+    {Resolution.daily},
+    'Maximum relative humidity at 2 m over the interval.',
+  ),
+
+  /// Minimum relative humidity at 2 m over the interval.
+  relativeHumidityMin(
+    'relative_humidity_min',
+    Unit.percent,
+    Aggregation.minimum,
+    {Resolution.daily},
+    'Minimum relative humidity at 2 m over the interval.',
+  ),
+
   /// Dew point temperature at 2 m.
   dewPoint('dew_point', Unit.celsius, Aggregation.instant, {
     Resolution.hourly,

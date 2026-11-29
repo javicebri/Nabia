@@ -118,6 +118,22 @@
       ],
       "description": "Mean relative humidity at 2 m over the interval."
     },
+    "relative_humidity_max": {
+      "unit": "percent",
+      "aggregation": "maximum",
+      "resolutions": [
+        "daily"
+      ],
+      "description": "Maximum relative humidity at 2 m over the interval."
+    },
+    "relative_humidity_min": {
+      "unit": "percent",
+      "aggregation": "minimum",
+      "resolutions": [
+        "daily"
+      ],
+      "description": "Minimum relative humidity at 2 m over the interval."
+    },
     "dew_point": {
       "unit": "celsius",
       "aggregation": "instant",

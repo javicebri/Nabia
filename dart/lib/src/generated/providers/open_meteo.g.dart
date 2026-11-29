@@ -17,7 +17,7 @@ abstract final class OpenMeteoContract {
   static const archiveUrl = 'https://archive-api.open-meteo.com/v1/archive';
 
   /// Constant `VERIFIED_ON` of the provider mapping.
-  static const verifiedOn = '2026-11-07';
+  static const verifiedOn = '2026-11-29';
 
   /// Constant `ATTRIBUTION` of the provider mapping.
   static const attribution =
@@ -49,7 +49,7 @@ abstract final class OpenMeteoContract {
     provider: 'open_meteo',
     dataset: 'forecast',
     referenceUrl: 'https://open-meteo.com/en/docs',
-    verifiedOn: '2026-11-07',
+    verifiedOn: '2026-11-29',
     hourly: {
       Variable.airTemperature: NativeVariable(
         name: 'temperature_2m',
@@ -158,6 +158,16 @@ abstract final class OpenMeteoContract {
         unit: Unit.percent,
         notes: '',
       ),
+      Variable.relativeHumidityMax: NativeVariable(
+        name: 'relative_humidity_2m_max',
+        unit: Unit.percent,
+        notes: '',
+      ),
+      Variable.relativeHumidityMin: NativeVariable(
+        name: 'relative_humidity_2m_min',
+        unit: Unit.percent,
+        notes: '',
+      ),
       Variable.precipitation: NativeVariable(
         name: 'precipitation_sum',
         unit: Unit.millimetre,
@@ -211,7 +221,7 @@ abstract final class OpenMeteoContract {
     provider: 'open_meteo',
     dataset: 'archive',
     referenceUrl: 'https://open-meteo.com/en/docs/historical-weather-api',
-    verifiedOn: '2026-11-07',
+    verifiedOn: '2026-11-29',
     hourly: {
       Variable.airTemperature: NativeVariable(
         name: 'temperature_2m',
@@ -312,6 +322,16 @@ abstract final class OpenMeteoContract {
       ),
       Variable.relativeHumidityMean: NativeVariable(
         name: 'relative_humidity_2m_mean',
+        unit: Unit.percent,
+        notes: '',
+      ),
+      Variable.relativeHumidityMax: NativeVariable(
+        name: 'relative_humidity_2m_max',
+        unit: Unit.percent,
+        notes: '',
+      ),
+      Variable.relativeHumidityMin: NativeVariable(
+        name: 'relative_humidity_2m_min',
         unit: Unit.percent,
         notes: '',
       ),
